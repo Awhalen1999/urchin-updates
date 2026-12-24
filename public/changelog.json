@@ -1,5 +1,10 @@
 [
   {
+    "version": "1.1.1",
+    "date": "2026-12-24",
+    "notes": "A small menu bar update.\n- Removed the server count next to the icon\n- Urchin only checks for servers while it’s open"
+  },
+  {
     "version": "1.1.0",
     "date": "2026-12-24",
     "notes": "A new Saved Servers window, and improved server support.\n- Command suggestions, and a warning when a command isn’t found\n- Commands without a port, like docker compose up, show as running\n- Servers move into Running as they start\n- Fixed Stop ending both servers when two share a folder\n- Additional bug fixes"

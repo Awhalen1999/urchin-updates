@@ -3,18 +3,15 @@
   <channel>
     <title>Urchin</title>
     <item>
-      <title>1.1.0</title>
-      <pubDate>Thu, 24 Dec 2026 17:02:34 -0330</pubDate>
-      <sparkle:version>22</sparkle:version>
-      <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
+      <title>1.1.1</title>
+      <pubDate>Thu, 24 Dec 2026 18:25:54 -0330</pubDate>
+      <sparkle:version>24</sparkle:version>
+      <sparkle:shortVersionString>1.1.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description sparkle:format="markdown"><![CDATA[A new Saved Servers window, and improved server support.
-- Command suggestions, and a warning when a command isn’t found
-- Commands without a port, like docker compose up, show as running
-- Servers move into Running as they start
-- Fixed Stop ending both servers when two share a folder
-- Additional bug fixes]]></description>
-      <enclosure url="https://github.com/Awhalen1999/urchin/releases/download/v1.1.0/urchin.dmg" type="application/octet-stream" sparkle:edSignature="G+bmwvgmtgb85ASA5ZmLWXjCsVE79S9eRuNRHHVXrIl7mMYvCcDd6Bm28G334xt3lOjLIckCk58PEEJMmF6FDQ==" length="3537086"/>
+      <description sparkle:format="markdown"><![CDATA[A small menu bar update.
+- Removed the server count next to the icon
+- Urchin only checks for servers while it’s open]]></description>
+      <enclosure url="https://github.com/Awhalen1999/urchin/releases/download/v1.1.1/urchin.dmg" type="application/octet-stream" sparkle:edSignature="XSsOchgNKeRbQ/8QgEOZrIrmwkXhIzucrhupFjNhgqpeDu7Q5nTyTZOx3ci75fmkSeldd1KL9YSKnOqvOXy+DA==" length="3536263"/>
     </item>
   </channel>
 </rss>
