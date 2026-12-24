@@ -3,15 +3,18 @@
   <channel>
     <title>Urchin</title>
     <item>
-      <title>1.0.1</title>
-      <pubDate>Thu, 24 Dec 2026 13:42:52 -0330</pubDate>
-      <sparkle:version>18</sparkle:version>
-      <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
+      <title>1.1.0</title>
+      <pubDate>Thu, 24 Dec 2026 17:02:34 -0330</pubDate>
+      <sparkle:version>22</sparkle:version>
+      <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description sparkle:format="markdown"><![CDATA[A small visual update.
-- Ports and commands now use JetBrains Mono
-- Slight color tweaks]]></description>
-      <enclosure url="https://github.com/Awhalen1999/urchin/releases/download/v1.0.1/urchin.dmg" type="application/octet-stream" sparkle:edSignature="YHJquC/96xiG9mJzu17gZmt64/JJcjkBZ5eTRRJdDGqPM36cAbOVrE+wYEBI+f29VPqfIMZrPeiltJGriHA5BQ==" length="3485150"/>
+      <description sparkle:format="markdown"><![CDATA[A new Saved Servers window, and improved server support.
+- Command suggestions, and a warning when a command isn’t found
+- Commands without a port, like docker compose up, show as running
+- Servers move into Running as they start
+- Fixed Stop ending both servers when two share a folder
+- Additional bug fixes]]></description>
+      <enclosure url="https://github.com/Awhalen1999/urchin/releases/download/v1.1.0/urchin.dmg" type="application/octet-stream" sparkle:edSignature="G+bmwvgmtgb85ASA5ZmLWXjCsVE79S9eRuNRHHVXrIl7mMYvCcDd6Bm28G334xt3lOjLIckCk58PEEJMmF6FDQ==" length="3537086"/>
     </item>
   </channel>
 </rss>
