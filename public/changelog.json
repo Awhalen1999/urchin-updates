@@ -1,5 +1,10 @@
 [
   {
+    "version": "1.0.1",
+    "date": "2026-12-24",
+    "notes": "A small visual update.\n- Ports and commands now use JetBrains Mono\n- Slight color tweaks"
+  },
+  {
     "version": "1.0.0",
     "date": "2026-12-23",
     "notes": "First release.\n- Lists your running dev servers in the menu bar\n- Open, copy, start, stop and restart them"

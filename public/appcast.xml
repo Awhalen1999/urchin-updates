@@ -3,15 +3,15 @@
   <channel>
     <title>Urchin</title>
     <item>
-      <title>1.0.0</title>
-      <pubDate>Wed, 23 Dec 2026 23:07:11 -0330</pubDate>
-      <sparkle:version>15</sparkle:version>
-      <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+      <title>1.0.1</title>
+      <pubDate>Thu, 24 Dec 2026 13:42:52 -0330</pubDate>
+      <sparkle:version>18</sparkle:version>
+      <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description sparkle:format="markdown"><![CDATA[First release.
-- Lists your running dev servers in the menu bar
-- Open, copy, start, stop and restart them]]></description>
-      <enclosure url="https://github.com/Awhalen1999/urchin/releases/download/v1.0.0/urchin.dmg" type="application/octet-stream" sparkle:edSignature="N/5W4vTrgE356oUphU0TkOwJQuTAds/U79unV4hUTAeVu5tngM3TVQlG5IzplJhBmmFci/T8b+oMI8cKxVNZDw==" length="3394154"/>
+      <description sparkle:format="markdown"><![CDATA[A small visual update.
+- Ports and commands now use JetBrains Mono
+- Slight color tweaks]]></description>
+      <enclosure url="https://github.com/Awhalen1999/urchin/releases/download/v1.0.1/urchin.dmg" type="application/octet-stream" sparkle:edSignature="YHJquC/96xiG9mJzu17gZmt64/JJcjkBZ5eTRRJdDGqPM36cAbOVrE+wYEBI+f29VPqfIMZrPeiltJGriHA5BQ==" length="3485150"/>
     </item>
   </channel>
 </rss>
