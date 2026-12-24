@@ -1,1 +1,7 @@
-[]
+[
+  {
+    "version": "1.0.0",
+    "date": "2026-12-23",
+    "notes": "First release.\n- Lists your running dev servers in the menu bar\n- Open, copy, start, stop and restart them"
+  }
+]
