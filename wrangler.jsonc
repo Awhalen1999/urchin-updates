@@ -1,0 +1,13 @@
+// update.urchin.awln.dev and download.urchin.awln.dev: a Worker that only serves
+// the files in `public`. Cloudflare deploys it on every push to main.
+{
+  "name": "urchin-updates",
+  "compatibility_date": "2026-12-08",
+  "routes": [
+    { "pattern": "update.urchin.awln.dev", "custom_domain": true },
+    { "pattern": "download.urchin.awln.dev", "custom_domain": true }
+  ],
+  "assets": {
+    "directory": "./public"
+  }
+}
